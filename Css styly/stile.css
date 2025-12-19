@@ -1,0 +1,194 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: rgb(254, 254, 254);
+    color: #2d3436;
+}
+
+/* CONTENEDOR GENERAL */
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* NAVBAR */
+.navbar {
+    background: linear-gradient(135deg, #2572c0 55%, #2b2f52 100%);
+    padding: 1rem 0;
+    box-shadow: 0 4px 8px rgba(102, 126, 234, 0.3);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo h1 {
+    font-size: 2rem;
+    font-weight: 900;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2.5rem;
+}
+
+.nav-menu a {
+    font-size: 1.2rem;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* HERO */
+.hero {
+    color: white;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("https://images.unsplash.com/photo-1609815697866-033945af9797?q=80") center/cover;
+    padding: 120px 20px;
+    text-align: center;
+    overflow: hidden;
+}
+
+.hero-content h2 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    font-weight: 900;
+}
+
+.hero-content p {
+    font-size: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.btn-primary {
+    background: white;
+    color: #1a82eb;
+    padding: 18px 50px;
+    display: inline-block;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 800;
+    font-size: 1.1rem;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #1a82eb;
+    color: white;
+    transform: translateY(-5px) scale(0.98);
+}
+
+/* CATEGORÍAS */
+.categorias {
+    padding: 60px 20px;
+    background: white;
+}
+
+.categorias .container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.categoria-card {
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+    transition: 0.3s;
+}
+
+.categoria-card:hover {
+    transform: translateY(-10px) scale(1.03);
+}
+
+.categoria-laptops {
+    background: linear-gradient(135deg, #2572c0 55%, #2b2f52 100%);
+}
+
+.categoria-gaming {
+    background: linear-gradient(135deg, #430958 55%, #02104d 100%);
+}
+
+.categoria-accesorios {
+    background: linear-gradient(135deg, #1ad3eb 55%, #2866a4 100%);
+}
+
+.categoria-ofertas {
+    background: linear-gradient(135deg, #031963 55%, #0474a8 100%);
+}
+
+/* PRODUCTOS */
+.productos-section {
+    padding: 4rem 5%;
+    background: linear-gradient(135deg, #5fa8f1 55%, #2e3fd4 100%);
+}
+
+.section-title {
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 4rem;
+    font-weight: 900;
+    background: linear-gradient(135deg, #3b12cf, #0b025a, #020b57);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.producto-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+}
+
+.productos-card {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s;
+    border: 2px solid transparent;
+    text-align: center;
+}
+
+.producto-image {
+    height: 280px;
+    position: relative;
+}
+
+.producto-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.productos-card:hover .producto-image img {
+    transform: scale(1.1) rotate(2deg);
+}
+
+.producto-info {
+    padding: 1rem;
+}
+
+.producto-info h3 {
+    color: black;
+    margin-bottom: 1.2rem;
+    font-size: 1.8rem;
+    line-height: 1.6;
+}
